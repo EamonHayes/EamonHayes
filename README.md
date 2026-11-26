@@ -1,16 +1,12 @@
-## Hi there 👋
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-banner-transparent-dark.png">
+    <img src="./assets/profile-banner-transparent-light.png" width="520" alt="Character silhouette and signature">
+  </picture>
+</p>
 
-<!--
-**EamonHayes/EamonHayes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm L
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  𝕷𝖔𝖌𝖎𝖈 𝖎𝖘 𝖙𝖍𝖊 𝖇𝖊𝖌𝖎𝖓𝖓𝖎𝖓𝖌 𝖔𝖋 𝖜𝖎𝖘𝖉𝖔𝖒, 𝖓𝖔𝖙 𝖙𝖍𝖊 𝖊𝖓𝖉.
+</p>
